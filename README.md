@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi, I'm David Ramos De Lucas
 
-<!--
-**daviddramosss/daviddramosss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & Business Administration graduate (**Universidad Complutense de Madrid**) currently pursuing a **Master's in Formal Methods in Computer Science and Engineering** (**UPM & UCM**).
 
-Here are some ideas to get you started:
+I focus on building reliable software systems end to end—combining backend engineering, relational data modeling, browser automation, and formal verification principles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Projects
+
+- **[Horizon](https://github.com/fransanchezzdl/Horizon)** — Full-stack financial analysis and portfolio management platform. Designed the relational schema in **Supabase (PostgreSQL)**, built the layered **FastAPI** backend (DAOs, DTOs, Services, Endpoints), implemented weighted return & risk-alert engines, and integrated predictive AI model outputs into the frontend.
+- **[Notch Panel](https://github.com/daviddramosss/Notch)** — Native **macOS** utility built in **Swift & SwiftUI** featuring a dual-window HUD and low-overhead asynchronous background telemetry for real-time CPU and RAM monitoring.
+- **[Dynamic Pricing Scraper](https://github.com/daviddramosss/tfg-ade-web-scraping)** — Asynchronous web scraping and data pipeline built with **Python** and **Playwright** to extract and analyze dynamic e-commerce pricing across multi-step browser sessions.
+
+---
+
+### Tech Stack
+
+- **Languages:** Python, Java, C/C++, Swift, SQL, JavaScript
+- **Backend & Data:** FastAPI, REST APIs, PostgreSQL, Supabase, NumPy, Pandas
+- **Tools & Infrastructure:** Docker, Git / GitHub, Playwright, Linux, Maude
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/david-ramos-de-lucas-041443352) · [Email](mailto:davidramosdelucas@gmail.com)
