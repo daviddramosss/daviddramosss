@@ -9,7 +9,7 @@ I focus on building reliable software systems end to end—combining backend eng
 ### Featured Projects
 
 - **[Horizon](https://github.com/fransanchezzdl/Horizon)** — Full-stack financial analysis and portfolio management platform. Designed the relational schema in **Supabase (PostgreSQL)**, built the layered **FastAPI** backend (DAOs, DTOs, Services, Endpoints), implemented weighted return & risk-alert engines, and integrated predictive AI model outputs into the frontend.
-- **[Notch Panel](https://github.com/daviddramosss/Notch)** — Native **macOS** utility built in **Swift & SwiftUI** featuring a dual-window HUD and low-overhead asynchronous background telemetry for real-time CPU and RAM monitoring.
+- **[Notch Panel](https://github.com/daviddramosss/Notch)** — Native **macOS** utility built with **Swift & SwiftUI** that brings an iPhone-style **Dynamic Island** to the MacBook notch. Provides persistent, cross-desktop access to customizable widgets (music, calendar, camera) alongside dedicated clipboard manager and AirDrop shelf windows.
 - **[Dynamic Pricing Scraper](https://github.com/daviddramosss/tfg-ade-web-scraping)** — Asynchronous web scraping and data pipeline built with **Python** and **Playwright** to extract and analyze dynamic e-commerce pricing across multi-step browser sessions.
 
 ---
